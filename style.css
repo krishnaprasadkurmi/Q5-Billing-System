@@ -1,0 +1,66 @@
+body{
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:#f0f4f8;
+  display:flex;
+  justify-content:center;
+  padding:30px 15px;
+}
+.card{
+  background:#fff;
+  max-width:560px;
+  width:100%;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+h1{ text-align:center; color:#1a5276; font-size:1.5rem; }
+table.input-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+table.input-table th{
+  background:#1a5276;
+  color:#fff;
+  padding:8px;
+  font-size:.9rem;
+}
+table.input-table td{
+  padding:6px;
+  border-bottom:1px solid #eee;
+}
+table.input-table input{
+  width:100%;
+  padding:7px 8px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:.95rem;
+}
+button{
+  width:100%;
+  padding:12px;
+  background:#1a5276;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  font-size:1rem;
+  cursor:pointer;
+  margin-top:18px;
+}
+button:hover{ background:#2e86c1; }
+#bill{
+  margin-top:22px;
+  padding:18px;
+  border-radius:8px;
+  background:#fdf9f0;
+  border:2px dashed #d4af37;
+  display:none;
+  font-family:'Courier New',monospace;
+}
+#bill h3{ text-align:center; margin-top:0; color:#8a6d1c; }
+#bill table{ width:100%; border-collapse:collapse; margin-top:10px; }
+#bill td, #bill th{ padding:5px 4px; font-size:.9rem; }
+#bill th{ border-bottom:2px solid #d4af37; text-align:left; }
+#bill .total-row td{ border-top:2px solid #d4af37; font-weight:bold; padding-top:8px; }
+#bill .discount-row td{ color:#e67e22; font-weight:bold; }
+.error{ color:#e74c3c; font-size:.85rem; margin-top:8px; display:none; }

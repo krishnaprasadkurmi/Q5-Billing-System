@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q5: Supermarket Bill Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>🛒 Supermarket Bill Generator</h1>
+  <p style="text-align:center;color:#777;margin-top:0;">Enter details for 3 purchased products</p>
+
+  <table class="input-table">
+    <tr><th>Product</th><th>Quantity</th><th>Unit Price (₹)</th></tr>
+    <tr>
+      <td>Product 1</td>
+      <td><input type="number" id="qty1" min="0" placeholder="Qty"></td>
+      <td><input type="number" id="price1" min="0" placeholder="Price"></td>
+    </tr>
+    <tr>
+      <td>Product 2</td>
+      <td><input type="number" id="qty2" min="0" placeholder="Qty"></td>
+      <td><input type="number" id="price2" min="0" placeholder="Price"></td>
+    </tr>
+    <tr>
+      <td>Product 3</td>
+      <td><input type="number" id="qty3" min="0" placeholder="Qty"></td>
+      <td><input type="number" id="price3" min="0" placeholder="Price"></td>
+    </tr>
+  </table>
+
+  <p class="error" id="errMsg">Please enter valid, non-negative quantity and price for all products.</p>
+
+  <button onclick="generateBill()">Generate Bill</button>
+
+  <div id="bill"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
